@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmanuel's Music Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎵 Emmanuel's Music Catalog</h1>
+      <p class="subtitle">A curated collection of hits across Hip-Hop, R&B, Afrobeats & more</p>
+    </header>
+
+    <main>
+      <!-- FEATURE 1: Filter by Genre -->
+      <section class="controls">
+        <div class="filter-group">
+          <label>Filter by Genre</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-genre="All" onclick="filterByGenre('All')">All</button>
+            <button class="filter-btn" data-genre="Hip-Hop" onclick="filterByGenre('Hip-Hop')">Hip-Hop</button>
+            <button class="filter-btn" data-genre="R&B" onclick="filterByGenre('R&B')">R&B</button>
+            <button class="filter-btn" data-genre="Afrobeats" onclick="filterByGenre('Afrobeats')">Afrobeats</button>
+          </div>
+        </div>
+
+        <!-- FEATURE 2: Sort -->
+        <div class="sort-group">
+          <label for="sort-select">Sort by</label>
+          <select id="sort-select" onchange="sortCards()">
+            <option value="streams">Most Streamed</option>
+            <option value="year">Newest First</option>
+            <option value="title">A–Z</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- CARD GRID -->
+      <div id="card-container">
+        <!-- template card required by starter code -->
+        <div class="card" style="display:none">
+          <img src="" alt="" />
+          <div class="card-info">
+            <h2></h2>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html> 
